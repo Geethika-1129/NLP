@@ -1,0 +1,6 @@
+pandas
+stremlit
+nltk
+numpy
+seaborn
+scikit_learn

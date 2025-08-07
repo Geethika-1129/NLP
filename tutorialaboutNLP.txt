@@ -1,0 +1,11 @@
+Data Preparation (Preprocessing):
+step-1:
+Tokenization:Breaking down text into smaller units (tokens)
+such as words,phrases,or subword units.
+step-2:
+Stemming/Lemmatization:Reducing words to their base or root from
+(e.g.,"running," "ran," "runs" to "run").
+Lemmatization is more so
+step-3:
+Stopword Removal:Eliminating common words (e.g., "the,"is,"and") that often carry little semantic meaning.
+Punctuation Removal:Removing punctions
